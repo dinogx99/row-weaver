@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<title>Row Weaver · Four OCR cell centers become two ordered rows, Item and Count above Ink and 3.</title>
+<rect x="0" y="0" width="1200" height="340" rx="0" fill="#F1F3FA"/>
+<g transform="translate(47 69)"><rect x="0" y="0" width="80" height="80" rx="18" fill="#4545BC"/><path d="M13 22H66M13 40H66M13 58H66M30 13V67M52 13V67" stroke="#F1F3FA" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="149" y="133" text-anchor="start" fill="#25305B" font-family="Arial, sans-serif" font-size="69" font-weight="700">Row Weaver</text>
+<text x="51" y="213" text-anchor="start" fill="#4545BC" font-family="Consolas, sans-serif" font-size="31" font-weight="600">(x, y)   →   JSON</text>
+<text x="620" y="100" text-anchor="start" fill="#434970" font-family="Consolas, sans-serif" font-size="27" font-weight="600">Item</text>
+<text x="752" y="121" text-anchor="start" fill="#434970" font-family="Consolas, sans-serif" font-size="27" font-weight="600">Count</text>
+<text x="609" y="245" text-anchor="start" fill="#434970" font-family="Consolas, sans-serif" font-size="27" font-weight="600">Ink</text>
+<text x="797" y="215" text-anchor="start" fill="#434970" font-family="Consolas, sans-serif" font-size="27" font-weight="600">3</text>
+<g id="step1"><path d="M618 145H845M618 274H845" stroke="#4545BC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="step2"><rect x="878" y="62" width="282" height="220" rx="12" fill="#25305B"/><path d="M895 169H1145M1003 82V263" stroke="#E1DDFC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="903" y="127" text-anchor="start" fill="#F1F3FA" font-family="Consolas, sans-serif" font-size="29" font-weight="600">Item</text><text x="1025" y="127" text-anchor="start" fill="#F1F3FA" font-family="Consolas, sans-serif" font-size="29" font-weight="600">Count</text><text x="903" y="236" text-anchor="start" fill="#F1F3FA" font-family="Consolas, sans-serif" font-size="29" font-weight="600">Ink</text><text x="1025" y="236" text-anchor="start" fill="#F1F3FA" font-family="Consolas, sans-serif" font-size="29" font-weight="600">3</text></g>
+</svg>
